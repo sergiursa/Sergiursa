@@ -1,5 +1,7 @@
 
-![Code](./Code.jfif)
+<p align="center">
+  <img src="./Code.jfif" alt="Code" width="400">
+</p>
 # 👋 Hola, soy Sergio Urbano
 Analista de Sistemas | Estudiante de Ingeniería en Sistemas | Desarrollador Full Stack 
 --
