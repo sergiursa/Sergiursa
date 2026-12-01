@@ -1,3 +1,5 @@
+
+![Code](./Code.jfif)
 # 👋 Hola, soy Sergio Urbano
 Analista de Sistemas | Estudiante de Ingeniería en Sistemas | Desarrollador Full Stack 
 --
