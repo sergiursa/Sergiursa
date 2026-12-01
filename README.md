@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./Code.jfif" alt="Code" width="400">
+  <img src="./Code-horizontal.jpg" alt="Code" width="600">
 </p>
 # 👋 Hola, soy Sergio Urbano
 Analista de Sistemas | Estudiante de Ingeniería en Sistemas | Desarrollador Full Stack 
