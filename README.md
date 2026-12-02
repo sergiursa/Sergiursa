@@ -3,7 +3,7 @@
   <img src="./cod26.jfif" alt="Code" width="100%">
 </p>
 <h1 align="center">👋 ¡Hola! Soy Sergio Urbano</h1>
-<p align="center"><strong>Analista de Sistemas · Estudiante de Ingeniería en Sistemas · Desarrollador Full Stack</strong></p>
+<h3 align="center">Analista de Sistemas · Estudiante de Ingeniería en Sistemas · Desarrollador Full Stack</h3>
 
 ---
 
@@ -26,6 +26,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![SQL Express](https://img.shields.io/badge/SQL_Express-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
