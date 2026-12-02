@@ -2,15 +2,20 @@
 <p align="center">
   <img src="./cod26.jfif" alt="Code" width="100%">
 </p>
-# 👋 Hola, soy Sergio Urbano
+<h1 align="center">👋 ¡Hola! Soy Sergio Urbano</h1>
+<p align="center"><strong>Analista de Sistemas · Estudiante de Ingeniería en Sistemas · Desarrollador Full Stack</strong></p>
 
-**Analista de Sistemas · Estudiante de Ingeniería en Sistemas · Desarrollador Full Stack**
+---
 
-Me apasiona crear **aplicaciones modernas, escalables y centradas en las personas**. Actualmente estoy ampliando mis conocimientos y trabajando con tecnologías de frontend y backend para desarrollar soluciones completas.
+## 🚀 Sobre mí
 
-## 🎯 Objetivo
+> Me apasiona crear **aplicaciones modernas, escalables y centradas en las personas**.
+>
+> Actualmente sigo ampliando mis conocimientos y trabajando con tecnologías de **frontend y backend** para desarrollar soluciones completas.
 
-Busco una oportunidad para crecer como **desarrollador Full Stack** y colaborar en proyectos desafiantes. Quiero aportar soluciones tecnológicas, aprender de cada experiencia y seguir fortaleciendo mis habilidades.
+## 🎯 Mi objetivo
+
+> Crecer como **desarrollador Full Stack** y colaborar en proyectos desafiantes, aportando soluciones tecnológicas mientras aprendo y fortalezco mis habilidades.
 
 ## 🛠️ Tecnologías
 
