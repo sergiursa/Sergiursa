@@ -39,4 +39,4 @@
 ## 📫 Contacto
 
 - Email: saus1@hotmail.com
-- LinkedIn: [tu-perfil](www.linkedin.com/in/saus)
+- LinkedIn: [tu-perfil](https://www.linkedin.com/in/saus/)
