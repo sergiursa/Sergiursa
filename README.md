@@ -30,6 +30,12 @@
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+## 📌 Proyectos destacados
+
+- **[Invitación de 15 años](https://github.com/sergiursa/InvitacionEvento)** — Invitación digital con detalles del evento, mapa, cuenta regresiva y formulario para confirmar asistencia. [Ver demo](https://invitacionevento.vercel.app).
+- **[E-commerce de blanquería](https://github.com/sergiursa/ecommerceBlanqueria)** — Tienda online para explorar productos, gestionar el carrito y completar pedidos por WhatsApp; incluye autenticación y panel para administrar el catálogo. [Ver demo](https://icommercebazar.vercel.app/).
+- **[API de productos](https://github.com/sergiursa/project-Node-Js)** — API REST con Node.js y Express para consultar, filtrar, crear y eliminar productos almacenados en Firestore; las operaciones de escritura requieren autenticación JWT. [Ver API](https://api-node-js-mu.vercel.app).
+
 ## 📫 Contacto
 
 - Email: saus1@hotmail.com
